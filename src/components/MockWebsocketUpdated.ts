@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import driverDataStore from "./datastore/driverDataStore";
+import driverDataStore from "../datastore/driverDataStore";
 import { getDefaultStore } from "jotai";
 
 function MockWebsocketUpdated() {

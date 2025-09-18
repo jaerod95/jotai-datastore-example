@@ -4,7 +4,7 @@ import { Provider } from "./components/ui/provider";
 import { Container, Flex, VStack } from "@chakra-ui/react";
 import { DriverTable, DriverSearch } from "./components/driver";
 import { AppHeader } from "./components/layout";
-import MockWebsocketUpdated from "./MockWebsocketUpdated";
+import MockWebsocketUpdated from "./components/MockWebsocketUpdated";
 
 function App() {
   "use client";

@@ -1,28 +1,32 @@
 import { useState } from "react";
-import { 
-  Card, 
-  VStack, 
-  HStack, 
-  Text, 
-  Input, 
-  Button, 
-  Badge, 
-  Table 
+import {
+  Card,
+  VStack,
+  HStack,
+  Text,
+  Input,
+  Button,
+  Badge,
+  Table,
 } from "@chakra-ui/react";
-import SuspendingErrorBoundary from "../../SuspendingErrorBoundary";
-import { DriverTableRow, DriverTableRowLoading, DriverTableRowError } from "./DriverTableRow";
+import SuspendingErrorBoundary from "../SuspendingErrorBoundary";
+import {
+  DriverTableRow,
+  DriverTableRowLoading,
+  DriverTableRowError,
+} from "./DriverTableRow";
 
 export function DriverSearch() {
   const [number, setNumber] = useState<number>(10);
   const [searchResults, setSearchResults] = useState<{ id: number }[]>([]);
-  
+
   return (
     <Card.Root flex="1" p="6" bg="white" shadow="sm">
       <VStack gap="4" align="stretch">
         <Text fontSize="lg" fontWeight="semibold" color="gray.700">
           Search Drivers
         </Text>
-        
+
         {/* Search Controls */}
         <Card.Root p="4" bg="gray.50" variant="outline">
           <VStack gap="3" align="stretch">
@@ -39,7 +43,9 @@ export function DriverSearch() {
               />
               <Button
                 colorPalette="blue"
-                onClick={() => setSearchResults([...searchResults, { id: number }])}
+                onClick={() =>
+                  setSearchResults([...searchResults, { id: number }])
+                }
                 size="sm"
               >
                 Add Driver

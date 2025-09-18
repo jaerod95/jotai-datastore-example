@@ -1,7 +1,7 @@
 import { useAtomValue } from "jotai";
 import { Table, Text, Badge, HStack, Spinner } from "@chakra-ui/react";
 import driverDataStore from "../../datastore/driverDataStore";
-import { DriverTableRowProps } from "../types";
+import type { DriverTableRowProps } from "../types";
 
 export function DriverTableRow({ driverId }: DriverTableRowProps) {
   const driver = useAtomValue(driverDataStore(driverId));
@@ -38,17 +38,25 @@ export function DriverTableRowLoading() {
       <Table.Cell>
         <HStack gap="2">
           <Spinner size="xs" />
-          <Text color="gray.500" fontSize="sm">Loading...</Text>
+          <Text color="gray.500" fontSize="sm">
+            Loading...
+          </Text>
         </HStack>
       </Table.Cell>
       <Table.Cell>
-        <Text color="gray.400" fontSize="sm">-</Text>
+        <Text color="gray.400" fontSize="sm">
+          -
+        </Text>
       </Table.Cell>
       <Table.Cell textAlign="end">
-        <Text color="gray.400" fontSize="sm">-</Text>
+        <Text color="gray.400" fontSize="sm">
+          -
+        </Text>
       </Table.Cell>
       <Table.Cell textAlign="end">
-        <Text color="gray.400" fontSize="sm">-</Text>
+        <Text color="gray.400" fontSize="sm">
+          -
+        </Text>
       </Table.Cell>
     </>
   );
@@ -59,20 +67,28 @@ export function DriverTableRowError() {
     <>
       <Table.Cell>
         <HStack gap="2">
-          <Text color="red.500" fontSize="sm">Error</Text>
+          <Text color="red.500" fontSize="sm">
+            Error
+          </Text>
           <Badge colorPalette="red" variant="subtle" size="sm">
             Failed to load
           </Badge>
         </HStack>
       </Table.Cell>
       <Table.Cell>
-        <Text color="gray.400" fontSize="sm">-</Text>
+        <Text color="gray.400" fontSize="sm">
+          -
+        </Text>
       </Table.Cell>
       <Table.Cell textAlign="end">
-        <Text color="gray.400" fontSize="sm">-</Text>
+        <Text color="gray.400" fontSize="sm">
+          -
+        </Text>
       </Table.Cell>
       <Table.Cell textAlign="end">
-        <Text color="gray.400" fontSize="sm">-</Text>
+        <Text color="gray.400" fontSize="sm">
+          -
+        </Text>
       </Table.Cell>
     </>
   );

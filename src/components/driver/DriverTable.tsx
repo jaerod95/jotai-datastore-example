@@ -1,7 +1,11 @@
 import { Table, Card, VStack, Heading } from "@chakra-ui/react";
-import SuspendingErrorBoundary from "../../SuspendingErrorBoundary";
-import { DriverTableRow, DriverTableRowLoading, DriverTableRowError } from "./DriverTableRow";
-import { DriverTableProps } from "../types";
+import SuspendingErrorBoundary from "../SuspendingErrorBoundary";
+import {
+  DriverTableRow,
+  DriverTableRowLoading,
+  DriverTableRowError,
+} from "./DriverTableRow";
+import type { DriverTableProps } from "../types";
 
 export function DriverTable({ drivers, title }: DriverTableProps) {
   return (

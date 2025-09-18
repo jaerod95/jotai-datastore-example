@@ -1,5 +1,13 @@
-import { Button, Card, VStack, HStack, Heading, Text, Badge } from "@chakra-ui/react";
-import { AppHeaderProps } from "../types";
+import {
+  Button,
+  Card,
+  VStack,
+  HStack,
+  Heading,
+  Text,
+  Badge,
+} from "@chakra-ui/react";
+import type { AppHeaderProps } from "../types";
 
 export function AppHeader({ driversCount, onLoadNextDriver }: AppHeaderProps) {
   return (
@@ -12,11 +20,7 @@ export function AppHeader({ driversCount, onLoadNextDriver }: AppHeaderProps) {
           Monitor and manage driver data in real-time
         </Text>
         <HStack gap="4">
-          <Button 
-            colorPalette="blue" 
-            onClick={onLoadNextDriver}
-            size="sm"
-          >
+          <Button colorPalette="blue" onClick={onLoadNextDriver} size="sm">
             Load Next Driver
           </Button>
           <Badge colorPalette="green" variant="subtle">
